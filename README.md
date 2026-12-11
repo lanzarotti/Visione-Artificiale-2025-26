@@ -2,7 +2,7 @@
 
 ## AVVISO
 
-L'esame scritto del 10/9/2026 si svolgerà in via Celoria, 18 in aula TAU alle ore 9.30
+L'esame scritto del 17/12/2026 si svolgerà in via Celoria, sala riunioni al 4^ piano alle ore 10.00
 
 
 ## Introduzione al corso
